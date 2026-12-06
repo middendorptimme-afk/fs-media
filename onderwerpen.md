@@ -15,3 +15,4 @@
 - 2026-11-22: lijfrente (Eindejaarsconsult met Kees, videocall-format), € 25.000 storten bij € 120.000 winst geeft € 12.375 minder belasting, later belast maar na AOW lager tarief (Timme)
 - 2026-11-23: KOR (geen btw rekenen, formaat rekensom), Kees fotograaf voor particulieren houdt € 2.914 per jaar over, niet voor zakelijke klanten, aanmelden uiterlijk 3 december (Timme)
 - 2026-12-01: kerstborrel aftrekbaar (formaat rekensom), 80% aftrekbaar en aftrek is geen geld terug, borrel van € 1.000 kost bij € 50.000 winst nog € 607 (Timme)
+- 2026-12-07: kopen voor de belasting (trial reel, formaat virale BV-bank), € 1.000 kosten scheelt maar zo'n € 330, net onder de KIA-grens van € 2.900 kan één aankoop 28% extra aftrek geven, CTA eindejaarscheck (Timme)
